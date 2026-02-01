@@ -1,0 +1,15 @@
+   # 环境变量（包含敏感信息如API密钥）
+   .env
+   
+   # Python
+   __pycache__/
+   *.pyc
+   venv/
+   .venv/
+   
+   # Node.js
+   node_modules/
+   
+   # IDE
+   .idea/
+   .vscode/
